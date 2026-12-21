@@ -5,7 +5,7 @@ date: 2026-12-21
 author: "Harry Morgan"
 college: "e Collegio Pembrochiae (Pembroke College)"
 society_role: "Senior President"
-tags: ["HT27"]
+tags: ["MT26"]
 categories: ["OSLA"]
 ---
 Liberal democrats should support Burnham's Household Levy to fund the BBC. The BBC is a vital institution that shapes Britain's soft power and has much to contribute.
