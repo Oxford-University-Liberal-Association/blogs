@@ -3,7 +3,7 @@ title: "The BBC is Extraordinary: When Will Our Politicians Make the Case for It
 draft: false
 date: 2026-12-21
 author: "Harry Morgan"
-college: "e Collegio Pembrochiae (Pembroke College)"
+college: "Collegium Pembrochiae (Pembroke College)"
 society_role: "Senior President"
 tags: ["MT26"]
 categories: ["OSLA"]
