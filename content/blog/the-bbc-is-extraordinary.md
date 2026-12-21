@@ -8,7 +8,7 @@ society_role: "Senior President"
 tags: ["HT27"]
 categories: ["OSLA"]
 ---
-Liberal democrats shoudl support Burnham's Household Levy to fund the BBC. The BBC is a vital institution that shapes Britain's soft power and has much to contribute.
+Liberal democrats should support Burnham's Household Levy to fund the BBC. The BBC is a vital institution that shapes Britain's soft power and has much to contribute.
 <!--more-->
 I feel compelled to write some thoughts down about why the BBC is so astoundingly brilliant for Brand Britain, our national consciousness, our political cultures, the existence of trusted and verified news, and everything else in between. I do so because of the abstract failure, by politicians on all sides of British politics, to make the case for the institution that is doing so much so well for this country; it produces exceptional value for money yet Westminster is happy to countenance conversations about it being reduced in size or potentially transformed into just another commercial channel requiring a subscription. The Conservatives have made a monumental political football out of the future of the BBC, with Badenoch using last week's PMQs to [attack the government for trying to make everyone contribute to the corporation](https://www.bbc.co.uk/news/live/ckregpdyj9wpt). Meanwhile, when questioned, she could not give any sense of what she saw as the future of the BBC except platitudes about further cuts - as if ignoring that the BBC is already in a process of [£500 million worth of cuts](https://www.bbc.co.uk/news/articles/cvgmqrrlej5o).
 
